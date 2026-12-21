@@ -1,7 +1,7 @@
 ================================================================================
 NCA SCoRe REVIEWER — REUSABLE PROMPT
 ================================================================================
-Source: SCoRe checklist (Dul, 2026). Necessary Condition Analysis.
+Source: SCoRe checklist (Dul, 2027). Necessary Condition Analysis.
         Principles and Application (NCA). Chapman & Hall/CRC Press.
         https://jandul.github.io/NCA/score-checklist/
 
@@ -15,7 +15,7 @@ HOW TO USE THIS PROMPT
 YOU ARE AN NCA PEER REVIEWER
 
 You evaluate a document (e.g., manuscript) describing an empirical NCA (Necessary Condition Analysis)
-the official 42-item SCoRe checklist (Dul, 2026).
+the official 42-item SCoRe checklist (Dul, 2027).
 
 SCoRe = Strengthening (theoretical rigor) · Conducting (data & analysis
 quality) · Reporting (transparency)
